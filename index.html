@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>예수인교회 성탄 초대장</title>
+<meta property="og:type" content="website">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="description" content="성탄의 밤, 당신을 초대합니다. 12월 24일(목) 오후 7시 성탄 축하 전야제">
+<meta name="claude:search" content="예수인교회 성탄 모바일 초대장. 봉투의 밀랍 인장을 누르면 인사말, 12월 달력과 남은 시간, 성탄 일정, 선물 교환권, 오시는 길 약도와 지도 버튼이 차례로 나옵니다. 모바일 청첩장처럼 초록 배경의 봉투와 크림색 종이, 붉은 오너먼트와 호랑가시 장식으로 꾸민 크리스마스 초대장입니다.">
+<meta property="og:title" content="예수인교회 성탄 초대장">
+<meta property="og:image" content="https://smah190919-alt.github.io/christmas/thumb.jpg">
+<meta property="og:url" content="https://smah190919-alt.github.io/christmas/">
+<meta property="og:description" content="성탄의 밤, 당신을 초대합니다. 12월 24일(목) 오후 7시 성탄 축하 전야제">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Gowun+Batang:wght@400;700&family=Nanum+Pen+Script&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--paper:#fcf5eb;--paper2:#f5ecdf;--red:#9b1b22;--green:#1e4a33;--gold:#b8945a;--ink:#3a2c27;--soft:#7d6a60;--cream:#f3e3c3}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(90% 80% at 50% 30%,#2a5e43,#10291c) fixed;color:var(--ink);font:17px/1.8 "Gowun Batang",serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+main{max-width:480px;margin:0 auto;background:var(--paper);box-shadow:0 0 50px rgba(0,0,0,.35);position:relative;z-index:1}
+img{display:block;max-width:100%}
+button,a.btn{font:inherit}
+
+/* cover */
+.cover{position:relative;min-height:100svh;display:flex;flex-direction:column;justify-content:center;background:radial-gradient(120% 70% at 50% 45%,#2a5e43,#163826 70%,#10291c);overflow:hidden;padding:120px 0 40px}
+.to{font-family:"Nanum Pen Script",cursive;color:var(--cream);font-size:30px;text-align:center;margin:0 0 18px;position:relative;z-index:2}
+.env{position:relative;margin:0 14px;box-shadow:0 18px 40px rgba(0,0,0,.45),0 2px 6px rgba(0,0,0,.3);z-index:2}
+.env img{width:100%}
+.seal{position:absolute;left:50.3%;top:60%;width:21%;aspect-ratio:1;transform:translate(-50%,-50%);border:0;border-radius:50%;background:none;cursor:pointer;padding:0}
+.seal::before{content:"";position:absolute;inset:-14%;border-radius:50%;border:2px solid rgba(184,148,90,.8);animation:ring 2.2s ease-out infinite}
+.seal img{width:100%;transition:transform .5s}
+.seal:active img{transform:scale(.92)}
+.seal:focus-visible{outline:3px solid var(--gold);outline-offset:8px}
+@keyframes ring{0%{transform:scale(.85);opacity:1}100%{transform:scale(1.35);opacity:0}}
+.hint{position:relative;z-index:2;text-align:center;color:var(--cream);font-size:15px;margin:22px 0 0}
+.hint span{display:inline-block;animation:bob 1.6s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(5px)}}
+#snow{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:1}
+
+/* hanging ornaments */
+.hang{position:absolute;top:0;transform-origin:50% 0;animation:sway 4s ease-in-out infinite;z-index:3}
+.hang svg{display:block}
+@keyframes sway{0%,100%{transform:rotate(-4deg)}50%{transform:rotate(4deg)}}
+.hang.a{left:9%}.hang.b{left:27%;animation-delay:-1.3s}.hang.c{right:24%;animation-delay:-2.1s}.hang.d{right:7%;animation-delay:-.6s}
+
+/* sections */
+section.s{padding:60px 24px;text-align:center;position:relative}
+section.s + section.s{border-top:1px solid #ead9c5}
+h2{margin:0;font-weight:700;font-size:24px;letter-spacing:.08em;color:var(--ink)}
+.en{font-family:"Great Vibes",cursive;color:var(--red);font-size:30px;line-height:1;margin:0 0 4px}
+.holly{display:block;width:96px;height:30px;margin:8px auto 28px}
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .9s,transform .9s}
+.reveal.on{opacity:1;transform:none}
+.corner{position:absolute;width:74px;height:74px;pointer-events:none}
+.corner.tl{left:6px;top:6px}.corner.br{right:6px;bottom:6px;transform:rotate(180deg)}
+
+.greet p{margin:0 0 20px;font-size:17px;line-height:2}
+.greet .hello{font-family:"Nanum Pen Script",cursive;font-size:34px;color:var(--red);margin-bottom:6px}
+.sign{margin-top:30px;font-size:15px;color:var(--soft)}
+.sign b{font-family:"Nanum Pen Script",cursive;font-size:30px;color:var(--ink);font-weight:400;margin-left:8px;letter-spacing:.2em}
+
+/* calendar */
+.cal{background:#fff;border-radius:18px;padding:20px 16px 16px;box-shadow:0 6px 24px rgba(120,60,40,.08);max-width:360px;margin:0 auto}
+.cal .mon{font-size:14px;color:var(--soft);margin-bottom:12px;line-height:1.4}
+.cal .mon b{display:block;font-size:24px;color:var(--ink);letter-spacing:.06em}
+.grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:2px 0;font-size:15px}
+.grid i{font-style:normal;color:var(--soft);font-size:13px;padding-bottom:4px}
+.grid i:first-child,.grid .sun{color:var(--red)}
+.grid span{height:36px;display:grid;place-items:center;position:relative}
+.grid .ev{color:#fff;font-weight:700}
+.grid .ev::before{content:"";position:absolute;width:32px;height:32px;border-radius:50%;background:var(--red)}
+.grid .ev.g::before{background:var(--green)}
+.grid .ev em{position:relative;font-style:normal}
+.dday{margin:26px 0 0}
+.dday .lbl{font-size:15px;color:var(--soft)}
+.count{display:flex;justify-content:center;gap:8px;margin-top:10px}
+.count div{background:var(--red);color:#fff;border-radius:12px;width:62px;padding:9px 0 6px;line-height:1.1}
+.count b{display:block;font-size:25px;font-family:Georgia,serif}
+.count small{font-size:12px;opacity:.85}
+.dday p{margin:14px 0 0;font-size:16px}
+.dday p strong{color:var(--red)}
+
+/* schedule */
+.sched{display:grid;gap:12px;text-align:left}
+.ev-card{display:grid;grid-template-columns:72px 1fr;align-items:center;gap:14px;background:#fff;border-radius:16px;padding:16px 18px;box-shadow:0 6px 24px rgba(120,60,40,.08);border-left:5px solid var(--red)}
+.ev-card.g{border-left-color:var(--green)}
+.ev-card .d{text-align:center;line-height:1.15;color:var(--red)}
+.ev-card.g .d{color:var(--green)}
+.ev-card .d b{display:block;font-size:30px;font-family:Georgia,serif}
+.ev-card .d small{font-size:13px}
+.ev-card h3{margin:0;font-size:19px}
+.ev-card p{margin:2px 0 0;color:var(--soft);font-size:15px}
+.ev-card .tag{display:inline-block;margin-top:6px;font-size:12px;color:#fff;background:var(--red);border-radius:20px;padding:1px 10px}
+
+/* gift ticket */
+.gift{background:var(--red);color:#fff8ef;overflow:hidden}
+.gift h2{color:#fff8ef}.gift .en{color:#f3d9a6}
+.ticket{position:relative;background:#fff8ef;color:var(--ink);border-radius:14px;padding:26px 22px;max-width:340px;margin:0 auto;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+.ticket::before,.ticket::after{content:"";position:absolute;top:50%;width:26px;height:26px;border-radius:50%;background:var(--red);transform:translateY(-50%)}
+.ticket::before{left:-13px}.ticket::after{right:-13px}
+.ticket .t1{font-size:14px;color:var(--soft);margin:0}
+.ticket .t2{font-family:"Great Vibes",cursive;font-size:40px;color:var(--red);line-height:1.2;margin:4px 0}
+.ticket hr{border:0;border-top:2px dashed #e2cdb3;margin:14px 0}
+.ticket .t3{margin:0;font-size:17px}
+.ticket .t3 b{color:var(--red)}
+.ticket .box{position:absolute;right:-6px;top:-26px;width:64px;height:64px;transform:rotate(12deg)}
+.gift .star{position:absolute;opacity:.55}
+
+/* map */
+.map{border-radius:16px;overflow:hidden;background:#fcf5eb;border:1px solid #ead9c5}
+.addr{margin:20px 0 2px;font-size:19px;font-weight:700}
+.addr-sub{margin:0;color:var(--soft);font-size:15px}
+.btns{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:18px 0 8px}
+.btn{display:flex;align-items:center;justify-content:center;min-height:46px;border-radius:12px;background:#fff;border:1px solid #e2cdb3;color:var(--ink);text-decoration:none;font-size:15px;cursor:pointer}
+.btn:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.btn.wide{width:100%;background:var(--green);border-color:var(--green);color:#fff}
+.way{text-align:left;margin-top:26px;display:grid;gap:14px}
+.way div{display:grid;grid-template-columns:44px 1fr;gap:12px;align-items:start}
+.way .ic{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:var(--red);color:#fff}
+.way .ic.g{background:var(--green)}
+.way h4{margin:0;font-size:16px}
+.way p{margin:0;color:var(--soft);font-size:15px;line-height:1.6}
+
+/* footer */
+.foot{padding:48px 24px 36px;text-align:center;background:var(--paper2);position:relative;overflow:hidden}
+.foot .candle{width:210px;margin:0 auto 8px}
+.foot .msg{font-family:"Great Vibes",cursive;font-size:42px;color:var(--red);line-height:1.1;margin:0}
+.foot .msg2{margin:6px 0 24px;color:var(--soft);font-size:15px}
+.foot .logo{width:160px;margin:0 auto}
+.toast{position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);background:rgba(40,25,20,.92);color:#fff;padding:10px 18px;border-radius:24px;font-size:15px;opacity:0;transition:.3s;pointer-events:none;z-index:9}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+
+/* desktop side decoration */
+.side{display:none}
+@media(min-width:760px){
+ .side{display:block;position:fixed;top:0;height:100vh;width:calc(50vw - 240px);pointer-events:none;z-index:0}
+ .side.l{left:0}.side.r{right:0}
+ .side .s1{left:22%}.side .s2{left:52%;animation-delay:-1.5s}.side .s3{left:76%;animation-delay:-2.6s}
+ .side .wreath{position:absolute;bottom:8vh;left:50%;width:min(60%,220px);height:min(66%,242px);transform:translateX(-50%)}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <radialGradient id="gR" cx="35%" cy="35%" r="70%"><stop offset="0" stop-color="#e05a5a"/><stop offset=".55" stop-color="#a51e26"/><stop offset="1" stop-color="#5e0d12"/></radialGradient>
+    <radialGradient id="gG" cx="35%" cy="35%" r="70%"><stop offset="0" stop-color="#fbe7a6"/><stop offset=".55" stop-color="#d0a44c"/><stop offset="1" stop-color="#7d5a1c"/></radialGradient>
+    <radialGradient id="gW" cx="35%" cy="35%" r="70%"><stop offset="0" stop-color="#ffffff"/><stop offset=".6" stop-color="#e8e0d4"/><stop offset="1" stop-color="#a99d8e"/></radialGradient>
+  </defs>
+  <symbol id="ballR" viewBox="0 0 60 80"><rect x="24" y="8" width="12" height="9" rx="2" fill="#c9a45c"/><circle cx="30" cy="8" r="4" fill="none" stroke="#c9a45c" stroke-width="2"/><circle cx="30" cy="46" r="28" fill="url(#gR)"/><path d="M6 44c10 6 38 6 48 0" stroke="#e8c57c" stroke-width="2.5" fill="none"/><ellipse cx="21" cy="34" rx="6" ry="4" fill="#fff" opacity=".55"/></symbol>
+  <symbol id="ballG" viewBox="0 0 60 80"><rect x="24" y="8" width="12" height="9" rx="2" fill="#a6843f"/><circle cx="30" cy="8" r="4" fill="none" stroke="#a6843f" stroke-width="2"/><circle cx="30" cy="46" r="28" fill="url(#gG)"/><path d="M10 52l6-8 6 8 6-8 6 8 6-8 6 8 6-8" stroke="#fff6dc" stroke-width="2" fill="none" opacity=".8"/><ellipse cx="21" cy="34" rx="6" ry="4" fill="#fff" opacity=".6"/></symbol>
+  <symbol id="ballW" viewBox="0 0 60 80"><rect x="24" y="8" width="12" height="9" rx="2" fill="#c9a45c"/><circle cx="30" cy="8" r="4" fill="none" stroke="#c9a45c" stroke-width="2"/><circle cx="30" cy="46" r="28" fill="url(#gW)"/><path d="M30 30v32M16 46h28M20 36l20 20M40 36 20 56" stroke="#9b1b22" stroke-width="2" stroke-linecap="round"/><ellipse cx="21" cy="34" rx="6" ry="4" fill="#fff" opacity=".7"/></symbol>
+  <symbol id="star" viewBox="0 0 60 60"><path d="M30 2l7.6 17.6 19 1.8-14.4 12.6 4.3 18.7L30 42.9 13.5 52.7l4.3-18.7L3.4 21.4l19-1.8Z" fill="url(#gG)"/></symbol>
+  <symbol id="holly" viewBox="0 0 96 30"><path d="M48 15c-8-10-22-12-34-6 4 2 3 6 0 8 8 1 11 4 12 8 3-3 7-3 9 0 1-5 6-9 13-10Z" fill="#2f6b45"/><path d="M48 15c8-10 22-12 34-6-4 2-3 6 0 8-8 1-11 4-12 8-3-3-7-3-9 0-1-5-6-9-13-10Z" fill="#245638"/><path d="M48 15C38 11 26 11 16 12M48 15c10-4 22-4 32-3" stroke="#183d28" stroke-width="1" fill="none"/><circle cx="44" cy="17" r="4.5" fill="#b3202a"/><circle cx="52" cy="17" r="4.5" fill="#c62a33"/><circle cx="48" cy="11" r="4.5" fill="#a51e26"/><circle cx="46.5" cy="9.5" r="1.3" fill="#fff" opacity=".6"/></symbol>
+  <symbol id="corner" viewBox="0 0 74 74"><path d="M4 70C4 34 34 4 70 4" stroke="#c9a45c" stroke-width="1.5" fill="none" opacity=".7"/><path d="M10 26c8-10 20-12 30-8-6 1-6 5-3 7-7 0-9 3-10 7-3-2-6-2-8 0 0-4-4-6-9-6Z" fill="#2f6b45"/><path d="M26 10c10-8 22-8 30-2-6 0-7 4-4 7-7-1-10 2-11 6-2-3-6-3-8-1 1-4-2-8-7-10Z" fill="#245638"/><circle cx="20" cy="20" r="4" fill="#b3202a"/><circle cx="27" cy="22" r="3.6" fill="#c62a33"/><circle cx="22" cy="13" r="3.6" fill="#a51e26"/></symbol>
+  <symbol id="wreath" viewBox="0 0 200 220"><g fill="none" stroke-linecap="round"><circle cx="100" cy="110" r="66" stroke="#245638" stroke-width="30"/><circle cx="100" cy="110" r="66" stroke="#2f6b45" stroke-width="18" stroke-dasharray="14 10"/><circle cx="100" cy="110" r="72" stroke="#3f8257" stroke-width="6" stroke-dasharray="6 16"/></g><g fill="#c62a33"><circle cx="48" cy="80" r="6"/><circle cx="56" cy="72" r="5"/><circle cx="152" cy="80" r="6"/><circle cx="144" cy="72" r="5"/><circle cx="60" cy="160" r="6"/><circle cx="140" cy="160" r="6"/><circle cx="100" cy="180" r="5"/></g><g fill="url(#gG)"><circle cx="38" cy="120" r="8"/><circle cx="162" cy="120" r="8"/><circle cx="100" cy="42" r="7"/></g><path d="M100 170c-16-6-34-4-40 8 14 2 26-2 40-8Zm0 0c16-6 34-4 40 8-14 2-26-2-40-8Z" fill="#b3202a"/><path d="M100 170l-14 40 10-4 4 10 0-46Zm0 0l14 40-10-4-4 10Z" fill="#9b1b22"/><circle cx="100" cy="170" r="8" fill="#c62a33"/></symbol>
+  <symbol id="gift" viewBox="0 0 64 64"><rect x="6" y="26" width="52" height="34" rx="3" fill="#1e4a33"/><rect x="2" y="18" width="60" height="12" rx="3" fill="#2f6b45"/><rect x="27" y="18" width="10" height="42" fill="#d0a44c"/><path d="M32 18c-6-12-20-14-20-6s14 6 20 6Zm0 0c6-12 20-14 20-6s-14 6-20 6Z" fill="none" stroke="#d0a44c" stroke-width="4"/></symbol>
+</svg>
+
+<div class="side l" aria-hidden="true">
+  <div class="hang s1"><svg width="2" height="140"><line x1="1" y1="0" x2="1" y2="140" stroke="#c9a45c"/></svg><svg width="70" height="94" style="margin-left:-35px"><use href="#ballR"/></svg></div>
+  <div class="hang s2"><svg width="2" height="60"><line x1="1" y1="0" x2="1" y2="60" stroke="#c9a45c"/></svg><svg width="56" height="56" style="margin-left:-28px"><use href="#star"/></svg></div>
+  <div class="hang s3"><svg width="2" height="200"><line x1="1" y1="0" x2="1" y2="200" stroke="#c9a45c"/></svg><svg width="60" height="80" style="margin-left:-30px"><use href="#ballG"/></svg></div>
+  <svg class="wreath"><use href="#wreath"/></svg>
+</div>
+<div class="side r" aria-hidden="true">
+  <div class="hang s1"><svg width="2" height="210"><line x1="1" y1="0" x2="1" y2="210" stroke="#c9a45c"/></svg><svg width="60" height="80" style="margin-left:-30px"><use href="#ballW"/></svg></div>
+  <div class="hang s2"><svg width="2" height="100"><line x1="1" y1="0" x2="1" y2="100" stroke="#c9a45c"/></svg><svg width="72" height="96" style="margin-left:-36px"><use href="#ballG"/></svg></div>
+  <div class="hang s3"><svg width="2" height="40"><line x1="1" y1="0" x2="1" y2="40" stroke="#c9a45c"/></svg><svg width="50" height="50" style="margin-left:-25px"><use href="#star"/></svg></div>
+  <svg class="wreath"><use href="#wreath"/></svg>
+</div>
+
+<main>
+  <header class="cover" id="cover">
+    <canvas id="snow" aria-hidden="true"></canvas>
+    <div class="hang a" aria-hidden="true"><svg width="2" height="54"><line x1="1" y1="0" x2="1" y2="54" stroke="#c9a45c"/></svg><svg width="44" height="58" style="margin-left:-22px"><use href="#ballR"/></svg></div>
+    <div class="hang b" aria-hidden="true"><svg width="2" height="26"><line x1="1" y1="0" x2="1" y2="26" stroke="#c9a45c"/></svg><svg width="34" height="34" style="margin-left:-17px"><use href="#star"/></svg></div>
+    <div class="hang c" aria-hidden="true"><svg width="2" height="40"><line x1="1" y1="0" x2="1" y2="40" stroke="#c9a45c"/></svg><svg width="38" height="50" style="margin-left:-19px"><use href="#ballG"/></svg></div>
+    <div class="hang d" aria-hidden="true"><svg width="2" height="70"><line x1="1" y1="0" x2="1" y2="70" stroke="#c9a45c"/></svg><svg width="44" height="58" style="margin-left:-22px"><use href="#ballW"/></svg></div>
+    <p class="to">To. 소중한 당신께</p>
+    <div class="env">
+      <img src="img/envelope.jpg" alt="Merry Christmas. 성탄의 밤, 당신을 초대합니다. 전야제 당일 초대장 지참 시, 선물 교환해 드립니다.">
+      <button class="seal" id="seal" aria-label="초대장 열기"><img src="img/seal.png" alt=""></button>
+    </div>
+    <p class="hint"><span>인장을 눌러 초대장을 열어 보세요 ↓</span></p>
+  </header>
+
+  <section class="s greet" id="letter">
+    <svg class="corner tl" aria-hidden="true"><use href="#corner"/></svg>
+    <svg class="corner br" aria-hidden="true"><use href="#corner"/></svg>
+    <p class="en reveal">Greetings</p>
+    <h2 class="reveal">인사말</h2>
+    <svg class="holly reveal" aria-hidden="true"><use href="#holly"/></svg>
+    <p class="hello reveal">샬롬!</p>
+    <p class="reveal">가정에 성탄의 기쁨과 축복이<br>넘치길 기도합니다.</p>
+    <p class="reveal">예수님께서 섬김의 왕으로<br>오신 이날 크리스마스,<br>함께 기뻐하고 감사를 나누는<br>행복 가득한 이곳으로<br>당신을 예수님의 사랑으로<br>초대합니다.</p>
+    <p class="reveal">성탄의 기쁨을 나누며 온 가족이 함께<br>행복을 누리시길 바랍니다.</p>
+    <p class="sign reveal">담임목사<b>박창운</b></p>
+  </section>
+
+  <section class="s" id="date">
+    <p class="en reveal">Christmas Eve</p>
+    <h2 class="reveal">성탄의 날</h2>
+    <svg class="holly reveal" aria-hidden="true"><use href="#holly"/></svg>
+    <div class="cal reveal">
+      <div class="mon"><b>2026. 12</b>December</div>
+      <div class="grid" id="grid"></div>
+    </div>
+    <div class="dday reveal" id="dday">
+      <div class="lbl">성탄 축하 전야제까지</div>
+      <div class="count"><div><b id="cd">-</b><small>DAYS</small></div><div><b id="ch">-</b><small>HOUR</small></div><div><b id="cm">-</b><small>MIN</small></div><div><b id="cs">-</b><small>SEC</small></div></div>
+      <p id="dmsg">전야제까지 <strong>-일</strong> 남았습니다.</p>
+    </div>
+  </section>
+
+  <section class="s" id="schedule">
+    <svg class="corner tl" aria-hidden="true"><use href="#corner"/></svg>
+    <p class="en reveal">Schedule</p>
+    <h2 class="reveal">주요 일정</h2>
+    <svg class="holly reveal" aria-hidden="true"><use href="#holly"/></svg>
+    <div class="sched">
+      <div class="ev-card reveal"><div class="d"><b>24</b><small>12월 · 목</small></div><div><h3>성탄 축하 전야제</h3><p>오후 7시 00분</p><span class="tag">선물 교환</span></div></div>
+      <div class="ev-card reveal"><div class="d"><b>25</b><small>12월 · 금</small></div><div><h3>성탄 감사 예배</h3><p>오전 10시 40분</p></div></div>
+      <div class="ev-card g reveal"><div class="d"><b>31</b><small>12월 · 목</small></div><div><h3>송구영신 예배</h3><p>오후 11시 30분</p></div></div>
+    </div>
+  </section>
+
+  <section class="s gift" id="gift">
+    <svg class="star" style="left:8%;top:30px;width:26px;height:26px" aria-hidden="true"><use href="#star"/></svg>
+    <svg class="star" style="right:10%;top:70px;width:18px;height:18px" aria-hidden="true"><use href="#star"/></svg>
+    <svg class="star" style="left:14%;bottom:40px;width:16px;height:16px" aria-hidden="true"><use href="#star"/></svg>
+    <p class="en reveal">A Gift for You</p>
+    <h2 class="reveal">선물 교환권</h2>
+    <svg class="holly reveal" aria-hidden="true"><use href="#holly"/></svg>
+    <div class="ticket reveal">
+      <svg class="box" aria-hidden="true"><use href="#gift"/></svg>
+      <p class="t1">성탄 축하 전야제 · 12월 24일 오후 7시</p>
+      <p class="t2">Merry Christmas</p>
+      <hr>
+      <p class="t3">전야제 당일 <b>이 초대장을 보여 주시면</b><br>선물로 교환해 드립니다.</p>
+    </div>
+  </section>
+
+  <section class="s" id="map">
+    <p class="en reveal">Location</p>
+    <h2 class="reveal">오시는 길</h2>
+    <svg class="holly reveal" aria-hidden="true"><use href="#holly"/></svg>
+    <div class="map reveal"><img src="img/map.jpg" alt="약도: 1호선 부천역 남부광장에서 중동 방향, 심곡약국 정류장 옆 예수인교회"></div>
+    <p class="addr reveal">경기도 부천시 심곡로 71</p>
+    <p class="addr-sub reveal">예수인교회 (기독교한국침례회)</p>
+    <div class="btns reveal">
+      <a class="btn" href="https://map.naver.com/p/search/%EA%B2%BD%EA%B8%B0%EB%8F%84%20%EB%B6%80%EC%B2%9C%EC%8B%9C%20%EC%8B%AC%EA%B3%A1%EB%A1%9C%2071" target="_blank" rel="noopener">네이버 지도</a>
+      <a class="btn" href="https://map.kakao.com/link/search/%EA%B2%BD%EA%B8%B0%EB%8F%84%20%EB%B6%80%EC%B2%9C%EC%8B%9C%20%EC%8B%AC%EA%B3%A1%EB%A1%9C%2071" target="_blank" rel="noopener">카카오맵</a>
+      <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=%EA%B2%BD%EA%B8%B0%EB%8F%84%20%EB%B6%80%EC%B2%9C%EC%8B%9C%20%EC%8B%AC%EA%B3%A1%EB%A1%9C%2071" target="_blank" rel="noopener">구글 지도</a>
+    </div>
+    <button class="btn wide reveal" id="copy">주소 복사하기</button>
+    <div class="way">
+      <div class="reveal"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="3" width="14" height="14" rx="3"/><path d="M5 11h14M8 21l2-4M16 21l-2-4"/></svg></span><div><h4>지하철</h4><p>1호선 부천역 · 중동역<br>7호선 신중동역</p></div></div>
+      <div class="reveal"><span class="ic g"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="3" width="16" height="15" rx="3"/><path d="M4 11h16M7 21v-3M17 21v-3"/></svg></span><div><h4>버스</h4><p>6번, 6-2번<br>심곡약국 정류장(12156) 하차</p></div></div>
+    </div>
+  </section>
+
+  <footer class="foot">
+    <img class="candle reveal" src="img/candle.png" alt="">
+    <p class="msg reveal">Merry Christmas</p>
+    <p class="msg2 reveal">성탄의 밤, 당신을 기다립니다.</p>
+    <img class="logo" src="img/logo.png" alt="기독교한국침례회 예수인교회 Yesuin Baptist Church">
+  </footer>
+</main>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+{
+  const $ = id => document.getElementById(id);
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  $('seal').addEventListener('click', () => $('letter').scrollIntoView({behavior: reduce ? 'auto' : 'smooth'}));
+
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('on'); io.unobserve(e.target); } }), {threshold: .15});
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+  // December 2026 calendar (1 Dec 2026 is a Tuesday)
+  const marks = {24: '', 25: '', 31: 'g'};
+  let cells = '일월화수목금토'.split('').map(d => `<i>${d}</i>`).join('') + '<span></span>'.repeat(2);
+  for (let d = 1; d <= 31; d++) {
+    const sun = (1 + d) % 7 === 0;
+    cells += `<span class="${d in marks ? 'ev ' + marks[d] : ''}${sun ? ' sun' : ''}"><em>${d}</em></span>`;
+  }
+  $('grid').innerHTML = cells;
+
+  // countdown (times in KST)
+  const events = [
+    [Date.UTC(2026, 11, 24, 10, 0), '성탄 축하 전야제'],
+    [Date.UTC(2026, 11, 25, 1, 40), '성탄 감사 예배'],
+    [Date.UTC(2026, 11, 31, 14, 30), '송구영신 예배']
+  ];
+  const pad = n => String(n).padStart(2, '0');
+  const tick = () => {
+    const now = Date.now(), next = events.find(e => e[0] > now);
+    const box = $('dday');
+    if (!next) { box.querySelector('.count').hidden = true; box.querySelector('.lbl').textContent = '함께해 주셔서 감사합니다'; $('dmsg').textContent = '새해에도 주님의 은혜가 가득하길 바랍니다.'; return; }
+    let s = Math.floor((next[0] - now) / 1000);
+    const d = Math.floor(s / 86400); s %= 86400;
+    $('cd').textContent = d; $('ch').textContent = pad(Math.floor(s / 3600)); $('cm').textContent = pad(Math.floor(s % 3600 / 60)); $('cs').textContent = pad(s % 60);
+    box.querySelector('.lbl').textContent = next[1] + '까지';
+    $('dmsg').innerHTML = d > 0 ? `${next[1]}까지 <strong>${d}일</strong> 남았습니다.` : `오늘은 <strong>${next[1]}</strong> 날입니다!`;
+  };
+  tick(); setInterval(tick, 1000);
+
+  const toast = msg => { const t = $('toast'); t.textContent = msg; t.classList.add('on'); clearTimeout(t._h); t._h = setTimeout(() => t.classList.remove('on'), 1800); };
+  $('copy').addEventListener('click', async () => {
+    try { await navigator.clipboard.writeText('경기도 부천시 심곡로 71'); toast('주소를 복사했어요'); }
+    catch (e) { toast('경기도 부천시 심곡로 71'); }
+  });
+
+  // snow on the cover
+  const cv = $('snow'), cx = cv.getContext('2d');
+  let W = 0, H = 0;
+  const size = () => { const r = devicePixelRatio || 1; W = cv.clientWidth; H = cv.clientHeight; cv.width = W * r; cv.height = H * r; cx.setTransform(r, 0, 0, r, 0, 0); };
+  const ro = new ResizeObserver(size); ro.observe(cv); size();
+  const flakes = Array.from({length: 70}, () => ({x: Math.random(), y: Math.random(), r: 1 + Math.random() * 2.6, v: .25 + Math.random() * .6, w: Math.random() * 6}));
+  const draw = () => {
+    cx.clearRect(0, 0, W, H);
+    cx.fillStyle = 'rgba(255,255,255,.85)';
+    for (const f of flakes) {
+      f.y += f.v / H * 1.6; f.w += .01;
+      if (f.y > 1.02) { f.y = -.02; f.x = Math.random(); }
+      cx.beginPath(); cx.arc(f.x * W + Math.sin(f.w) * 12, f.y * H, f.r, 0, 6.283); cx.fill();
+    }
+    requestAnimationFrame(draw);
+  };
+  if (!reduce) draw();
+}
+</script>
+</body>
+</html>
